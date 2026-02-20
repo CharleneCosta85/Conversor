@@ -10,7 +10,7 @@ public class Menu {
         System.out.println("4 - BRL para EUR");
         System.out.println("5 - USD para EUR");
         System.out.println("6 - EUR para USD");
-        System.out.println("7 - Sair");
+        System.out.println("7 - Ver histórico");
         System.out.print("Escolha uma opção: ");
     }
 
